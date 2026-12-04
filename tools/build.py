@@ -338,6 +338,12 @@ pages.append(page('/danse/',
 <article class="carte"><h3>Salsa</h3><p>Pour adultes. Une danse joyeuse et rythmée, pour se lâcher et partager.</p></article>
 <article class="carte"><h3>Danse pour enfants</h3><p>Éveil et découverte du mouvement, de la musique et de l’expression.</p></article>
 </div>
+<aside class="encart encart--etude" aria-labelledby="histoire-titre">
+<p class="eyebrow">Pour aller plus loin</p>
+<h3 id="histoire-titre">Musique chargée d’histoire</h3>
+<p>Une exposition d’Un Lugar qui raconte l’histoire de la salsa en dix panneaux, des tambours d’Afrique aux pistes de danse d’aujourd’hui. Écoutez la clave, suivez trois exercices pour la piste et téléchargez le livret gratuit.</p>
+<a class="lien-fleche" href="https://unlugar.org/proyectos/musica-con-historia/fr/" target="_blank" rel="noopener">Découvrir l’exposition<span class="visually-hidden"> (nouvel onglet)</span></a>
+</aside>
 </div></section>
 {vague()}
 <section class="section section--sable" aria-labelledby="methode-titre"><div class="wrap duo">

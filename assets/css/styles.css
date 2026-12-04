@@ -381,3 +381,7 @@ body::before{content:"";position:fixed;z-index:-1;pointer-events:none;top:50%;ri
 .offre__corps{padding:var(--s-5) var(--s-5) var(--s-6);display:flex;flex-direction:column;flex:1}
 .offre__corps .lien-fleche{margin-top:auto}
 @media (min-width:56rem){.offres--lineas .offre--carte,.offres--lineas .offre--carte:first-child{padding:0;border-left:0}}
+/* Encart « Pour aller plus loin » (page Danse) */
+.encart--etude{margin-top:var(--s-6);max-width:46rem;background:#FFFDF9;border-left-color:var(--or-fonce)}
+.encart--etude h3{font-size:clamp(1.4rem,1.1rem + 1vw,1.8rem);color:var(--lagon-fonce);margin-bottom:var(--s-3)}
+.encart--etude p:not(.eyebrow){color:var(--basalte-2)}
