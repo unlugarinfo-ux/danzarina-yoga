@@ -71,7 +71,7 @@ pages.append(page(u('danse'),
  'Dance classes with Danzarina in the south of Réunion Island: tango and salsa for adults, dance for children. Practise at your own pace, without pressure.',
  titre('Dance', 'Dance classes', 'Dancing for the joy of movement, music and meeting others, at your own pace and with no competitive spirit.'),
  f'''<section class="section" style="padding-top:0"><div class="wrap">
-{picture('hero-danse-a-deux-16x9', 'A couple dancing together in a meadow, in orange T-shirts, in the late-afternoon sun.', '(min-width: 72rem) 68rem, 100vw', cls='', mobile=('hero-danse-a-deux-4x5', '(max-width: 35.99rem)'))}
+{picture('danse-couple-public-16x9', 'A couple in orange T-shirts dancing in a close embrace on the grass at sunset, watched by an audience seated at the foot of the mountains.', '(min-width: 72rem) 68rem, 100vw', cls='img-pleine', mobile=('danse-couple-public-4x5', '(max-width: 35.99rem)'))}
 </div></section>
 <section class="section" style="padding-top:0" aria-labelledby="styles-titre"><div class="wrap">
 <h2 id="styles-titre">The dances we teach</h2>

@@ -71,7 +71,7 @@ pages.append(page(u('danse'),
  'Clases de danza con Danzarina en el sur de La Reunión: tango y salsa para adultos, danza para niños. Una práctica a tu ritmo, sin presión.',
  titre('Danza', 'Clases de danza', 'Bailar por el placer del movimiento, de la música y del encuentro, a tu ritmo y sin espíritu de competición.'),
  f'''<section class="section" style="padding-top:0"><div class="wrap">
-{picture('hero-danse-a-deux-16x9', 'Una pareja baila en un prado, con camisetas naranjas, al sol del final del día.', '(min-width: 72rem) 68rem, 100vw', cls='', mobile=('hero-danse-a-deux-4x5', '(max-width: 35.99rem)'))}
+{picture('danse-couple-public-16x9', 'Una pareja con camisetas naranjas baila abrazada sobre la hierba, al atardecer, ante un público sentado al pie de las montañas.', '(min-width: 72rem) 68rem, 100vw', cls='img-pleine', mobile=('danse-couple-public-4x5', '(max-width: 35.99rem)'))}
 </div></section>
 <section class="section" style="padding-top:0" aria-labelledby="styles-titre"><div class="wrap">
 <h2 id="styles-titre">Las danzas que ofrecemos</h2>

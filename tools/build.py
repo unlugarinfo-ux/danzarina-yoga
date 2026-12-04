@@ -329,7 +329,7 @@ pages.append(page('/danse/',
  'Cours de danse avec Danzarina dans le Sud de La Réunion : tango et salsa pour adultes, danse pour enfants. Une pratique à votre rythme, sans pression.',
  titre('Danse', 'Cours de danse', 'Danser pour le plaisir du mouvement, de la musique et de la rencontre, à votre rythme et sans esprit de compétition.'),
  f'''<section class="section" style="padding-top:0"><div class="wrap">
-{picture('hero-danse-a-deux-16x9', 'Un couple danse à deux dans une prairie, en t-shirts orange, au soleil de fin de journée.', '(min-width: 72rem) 68rem, 100vw', cls='', mobile=('hero-danse-a-deux-4x5', '(max-width: 35.99rem)'))}
+{picture('danse-couple-public-16x9', 'Un couple en t-shirts orange danse enlacé sur l’herbe, au coucher du soleil, devant un public assis au pied des montagnes.', '(min-width: 72rem) 68rem, 100vw', cls='img-pleine', mobile=('danse-couple-public-4x5', '(max-width: 35.99rem)'))}
 </div></section>
 <section class="section" style="padding-top:0" aria-labelledby="styles-titre"><div class="wrap">
 <h2 id="styles-titre">Les danses proposées</h2>

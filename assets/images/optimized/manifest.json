@@ -245,5 +245,25 @@
    578,
    722
   ]
+ },
+ "danse-couple-public-16x9": {
+  "widths": [
+   768,
+   997
+  ],
+  "ratio": [
+   997,
+   561
+  ]
+ },
+ "danse-couple-public-4x5": {
+  "widths": [
+   480,
+   514
+  ],
+  "ratio": [
+   514,
+   642
+  ]
  }
 }
