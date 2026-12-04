@@ -80,6 +80,12 @@ pages.append(page(u('danse'),
 <article class="carte"><h3>Salsa</h3><p>For adults. A joyful, rhythmic dance to let go and share.</p></article>
 <article class="carte"><h3>Dance for children</h3><p>An introduction to and discovery of movement, music and expression.</p></article>
 </div>
+<aside class="encart encart--etude" aria-labelledby="history-title">
+<p class="eyebrow">Go further</p>
+<h3 id="history-title">Music steeped in history</h3>
+<p>An exhibition by Un Lugar that tells the story of salsa in ten panels, from the drums of Africa to today’s dance floors. Listen to the clave, follow three exercises for the dance floor and download the free booklet (in French).</p>
+<a class="lien-fleche" href="https://unlugar.org/proyectos/musica-con-historia/fr/" target="_blank" rel="noopener" hreflang="fr">Discover the exhibition<span class="visually-hidden"> (opens in a new tab)</span></a>
+</aside>
 </div></section>
 {vague()}
 <section class="section section--sable" aria-labelledby="methode-titre"><div class="wrap duo">
