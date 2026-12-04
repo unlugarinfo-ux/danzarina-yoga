@@ -20,7 +20,7 @@ SITE = {
     'instagram': 'https://www.instagram.com/danzarina_association/',
     'instagram_nom': '@danzarina_association',
     'facebook': 'https://www.facebook.com/danzarinafrance/',
-    'zone': 'Saint-Joseph et le Sud de La Réunion',
+    'zone': 'La Réunion',
 }
 
 NAV = ['danse', 'yoga', 'perso', 'ateliers', 'hotels', 'apropos']
@@ -53,7 +53,7 @@ CH = {
  'fr': {'menu':'Menu','lang': 'fr', 'locale': 'fr_FR', 'nom': 'Français', 'court': 'FR',
         'nav': {'danse': 'Danse', 'yoga': 'Yoga', 'perso': 'Cours personnalisés', 'ateliers': 'Ateliers', 'hotels': 'Hôtels & partenaires', 'apropos': 'À propos', 'contact': 'Contact', 'accueil': 'Accueil'},
         'skip': 'Aller au contenu', 'marque': 'Danzarina, danse et yoga : accueil', 'sous_marque': 'Danse &amp; Yoga', 'nav_label': 'Navigation principale', 'langues': 'Langue du site',
-        'pied_txt': 'Cours de danse et de yoga, ateliers et séances personnalisées.', 'zone_t': 'Zone d’activité', 'zone': 'Saint-Joseph et le Sud de La Réunion',
+        'pied_txt': 'Cours de danse et de yoga, ateliers et séances personnalisées.', 'zone_t': 'Zone d’activité', 'zone': 'La Réunion',
         'mentions': 'Mentions légales', 'confid': 'Politique de confidentialité', 'logo_alt': 'Logo Danzarina',
         'cta_t': 'Une question, une envie ?', 'cta_x': 'Écrivez-nous ou appelez-nous : nous vous répondons avec plaisir.', 'cta_b': 'Nous contacter', 'appeler': 'Appeler le',
         'yp_t': 'Yoga à la plage · Grand Anse', 'yp_lieu': 'Lieu', 'yp_lieu_v': 'Plage de Grand Anse, Saint-Joseph', 'yp_jour': 'Jour', 'yp_jour_v': 'Le mardi', 'yp_h': 'Horaire', 'yp_h_v': 'De 9h30 à 11h', 'yp_style': 'Style',
@@ -62,7 +62,7 @@ CH = {
  'es': {'menu':'Menú','lang': 'es', 'locale': 'es_ES', 'nom': 'Español', 'court': 'ES',
         'nav': {'danse': 'Danza', 'yoga': 'Yoga', 'perso': 'Clases personalizadas', 'ateliers': 'Talleres', 'hotels': 'Hoteles', 'apropos': 'Quiénes somos', 'contact': 'Contacto', 'accueil': 'Inicio'},
         'skip': 'Ir al contenido', 'marque': 'Danzarina, danza y yoga: inicio', 'sous_marque': 'Danza y Yoga', 'nav_label': 'Navegación principal', 'langues': 'Idioma de la web',
-        'pied_txt': 'Clases de danza y de yoga, talleres y sesiones personalizadas.', 'zone_t': 'Zona de actividad', 'zone': 'Saint-Joseph y el sur de La Reunión',
+        'pied_txt': 'Clases de danza y de yoga, talleres y sesiones personalizadas.', 'zone_t': 'Zona de actividad', 'zone': 'La Reunión',
         'mentions': 'Aviso legal', 'confid': 'Política de privacidad', 'logo_alt': 'Logotipo de Danzarina',
         'cta_t': '¿Una pregunta, unas ganas?', 'cta_x': 'Escríbenos o llámanos: te respondemos con gusto.', 'cta_b': 'Contactarnos', 'appeler': 'Llamar al',
         'yp_t': 'Yoga en la playa · Grand Anse', 'yp_lieu': 'Lugar', 'yp_lieu_v': 'Playa de Grand Anse, Saint-Joseph', 'yp_jour': 'Día', 'yp_jour_v': 'Los martes', 'yp_h': 'Horario', 'yp_h_v': 'De 9:30 a 11:00', 'yp_style': 'Estilo',
@@ -71,7 +71,7 @@ CH = {
  'en': {'menu':'Menu','lang': 'en', 'locale': 'en_GB', 'nom': 'English', 'court': 'EN',
         'nav': {'danse': 'Dance', 'yoga': 'Yoga', 'perso': 'Private lessons', 'ateliers': 'Workshops', 'hotels': 'Hotels & partners', 'apropos': 'About', 'contact': 'Contact', 'accueil': 'Home'},
         'skip': 'Skip to content', 'marque': 'Danzarina, dance and yoga: home', 'sous_marque': 'Dance &amp; Yoga', 'nav_label': 'Main navigation', 'langues': 'Site language',
-        'pied_txt': 'Dance and yoga classes, workshops and private sessions.', 'zone_t': 'Where we work', 'zone': 'Saint-Joseph and the south of Réunion Island',
+        'pied_txt': 'Dance and yoga classes, workshops and private sessions.', 'zone_t': 'Where we work', 'zone': 'Réunion Island',
         'mentions': 'Legal notice', 'confid': 'Privacy policy', 'logo_alt': 'Danzarina logo',
         'cta_t': 'A question, an idea?', 'cta_x': 'Write to us or give us a call: we will be glad to reply.', 'cta_b': 'Contact us', 'appeler': 'Call',
         'yp_t': 'Beach yoga · Grand Anse', 'yp_lieu': 'Place', 'yp_lieu_v': 'Grand Anse beach, Saint-Joseph', 'yp_jour': 'Day', 'yp_jour_v': 'Tuesdays', 'yp_h': 'Time', 'yp_h_v': '9.30 to 11 am', 'yp_style': 'Style',
